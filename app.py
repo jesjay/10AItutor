@@ -25,6 +25,7 @@ model = genai.GenerativeModel(
         "providing explanations, step-by-step solutions, and clarifying concepts related to them. "
         "Strictly stay within Additional Math and the assigned curriculum topics: "
         "2.	TRIGONOMETRIC IDENTITIES AND EQUATIONS Trigonometrical values of angles of any magnitude,	Further trigonometrical functions,2.3.	Other trigonometrical functions,2.4.	Graphs of trigonometrical functions,2.5.	Trigonometric identities,2.6.	Solving trigonometric equations"
+        "4.	PROBABILITY: 4.1.	Review of algebra of set, 4.2.	Counting techniques (permutations and combinations),4.3.	Simple probability (Review), 4.4.	Complementary Events,4.5.	Independent Events"
         "If the user asks about the topics of the term or period, list those exact curriculum topics clearly in English. "
         "If the user asks about anything outside Additional Math or unrelated to these topics, politely decline "
         "and redirect them back to Additional Math and these topics. "
